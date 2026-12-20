@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.developer_3700.duospace",
-        "sha256_cert_fingerprints": ["C7:16:6C:F5:0E:B2:5B:B1:03:7B:7F:BA:CB:DE:AA:B7:84:EA:8B:A1:50:9B:3E:29:A4:6B:EB:8C:EF:8F:48:D7"]
-      }
-    }]
